@@ -27,12 +27,12 @@ const footerData = {
         {
             label: "Facebook",
             icon: "bx bxl-facebook",
-            href: "https://www.facebook.com/at.129516/"
+            href: "https://www.facebook.com/banh.mi.bo.sua.694421/"
         },
         {
             label: "Instagram",
             icon: "bx bxl-instagram",
-            href: "https://www.instagram.com/merlin_1204"
+            href: "https://www.instagram.com/mushroom_1204/?hl=en"
         },
         {
             label: "GitHub",

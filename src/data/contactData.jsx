@@ -35,7 +35,7 @@ const contactData = {
         },
         {
             label: "Instagram",
-            href: "https://www.instagram.com/merlin_1204",
+            href: "https://www.instagram.com/mushroom_1204/?hl=en",
             icon: "bx bxl-instagram",
             description: "My visual journal & life updates",
         },

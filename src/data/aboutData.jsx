@@ -10,7 +10,7 @@ const aboutData = {
         { label: "Email", value: "datbeo1204@gmail.com", icon: "bx bx-envelope" },
         { label: "Phone", value: "0789179033", icon: "bx bx-phone" },
         { label: "Education", value: "FPT Aptech SaiGon", icon: "bx bx-book" },
-        { label: "GPA", value: "3.55 / 4.00", icon: "bx bx-award" },
+        { label: "GPA", value: "3.75 / 4.00", icon: "bx bx-award" },
     ],
 
     resume: {
